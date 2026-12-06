@@ -158,7 +158,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
-
+C:\SmartInventory\20261206-0932-12.1015529.mp4
 ## 9. Testing
 
 The application can be tested by performing these operations:
